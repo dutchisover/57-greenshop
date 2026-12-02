@@ -1,0 +1,158 @@
+.page__mv {
+	background-image: url(../image/bg_mv.jpg);
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position: center;
+}
+
+.page__mv {
+	background-image: url(../image/bg_mv.jpg);
+}
+
+.page-contact {
+	margin-top: 70px;
+	margin-right: auto;
+	margin-left: auto;
+	max-width: 500px;
+	width: 90%;
+}
+
+.contact__copy {
+	color: #6d7c6c;
+	text-align: center;
+	font-weight: 700;
+	font-size: 24px;
+	line-height: 1.6;
+}
+
+.contact__text {
+	margin-top: 30px;
+	text-align: center;
+}
+
+.contact__form {
+	margin-top: 60px;
+}
+
+.contact__form-group {
+	margin-top: 40px;
+}
+
+.contact__form-group:first-of-type {
+	margin-top: 0;
+}
+
+.contact__label {
+	display: flex;
+	align-items: flex-end;
+	margin-bottom: 5px;
+}
+
+.contact__label span {
+	display: flex;
+	margin-left: 13px;
+	padding: 0 5px;
+	border: 1px solid;
+	color: #e20000;
+	font-size: 13px;
+}
+
+.contact__input,
+.contact__select,
+.contact__textarea {
+	padding: 9px 15px 4px;
+	width: 100%;
+	border: 1px solid #aaa;
+}
+
+.contact__input::placeholder,
+.contact__select::placeholder,
+.contact__textarea::placeholder {
+	color: #c2c2c2;
+}
+
+.contact__radio {
+	appearance: auto;
+}
+
+.contact__radio-container {
+	display: flex;
+	gap: 30px;
+}
+
+.contact__select-container {
+	position: relative;
+	width: 264px;
+}
+
+.contact__select-container::after {
+	content: '';
+	position: absolute;
+	top: 50%;
+	right: 19px;
+	display: block;
+	width: 10px;
+	height: 12px;
+	background-image: url(../image/icon_arrow-down.svg);
+	background-position: center;
+	background-size: contain;
+	background-repeat: no-repeat;
+	transform: translateY(-50%);
+}
+
+.contact__select:invalid {
+	color: #c2c2c2;
+}
+
+.contact__textarea {
+	height: 124px;
+}
+
+.contact__caution {
+	padding-left: 1em;
+	text-indent: -1em;
+	font-size: 13px;
+}
+
+.contact__caution::before {
+	content: '＊';
+}
+
+.contact__caution:not(:first-of-type) {
+	margin-top: 7px;
+}
+
+.contact__form-checkbox {
+	display: flex;
+	align-items: baseline;
+	justify-content: center;
+	gap: 15px;
+}
+
+.contact__checkbox {
+	appearance: auto;
+}
+
+.contact__button-area {
+	display: flex;
+	justify-content: center;
+	margin-top: 50px;
+}
+
+.contact__button {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 277px;
+	height: 66px;
+	border: 2px solid;
+	color: #6d7c6c;
+	font-weight: 600;
+	font-size: 18px;
+	transition: background-color .3s, color .3s;
+}
+
+.contact__button:hover {
+	background-color: #6d7c6c;
+	color: #fff;
+}
