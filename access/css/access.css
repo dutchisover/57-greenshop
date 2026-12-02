@@ -4,3 +4,70 @@
 	background-size: cover;
 	background-position: center;
 }
+
+
+/* アクセス */
+.access {
+	margin-top: 140px;
+}
+
+.access__container {
+	display: flex;
+	gap: 40px;
+}
+
+.access__box {
+	width: 46.6%;
+}
+
+.access__table {
+	width: 100%;
+}
+
+.access__table th,
+.access__table td {
+	padding-top: 8px;
+	padding-bottom: 10px;
+	border: 2px solid #fff;
+}
+
+.access__table th {
+	background-color: #6d7c6c;
+	color: #fff;
+	text-align: center;
+	font-weight: 400;
+	width: 120px;
+}
+
+.access__table td {
+	padding-left: 15px;
+	background-color: rgba(163, 183, 162, .195);
+}
+
+.access__button {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-top: 30px;
+	width: 100%;
+	height: 48px;
+	border: 2px solid;
+	border-radius: 10px;
+	color: #6d7c6c;
+}
+
+
+.access__map {
+	width: 50%;
+	aspect-ratio: 600 / 370;
+}
+
+.access__map iframe {
+	width: 100%;
+	height: 100%;
+}
+
+
+.access+.contact {
+	margin-top: 140px;
+}
