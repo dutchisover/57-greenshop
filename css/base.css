@@ -19,6 +19,54 @@ img {
 	margin-right: auto;
 }
 
+/* 見出し */
+.title--main {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	color: #6d7c6c;
+	font-family: Lato, sans-serif;
+	font-size: 40px;
+	font-weight: 700;
+	letter-spacing: .1em;
+}
+
+.title--main span {
+	position: relative;
+	padding-left: 20px;
+	font-family: "Noto Sans JP", sans-serif;
+	font-size: 14px;
+	font-weight: 400;
+	letter-spacing: 0;
+}
+
+.title--main span::before {
+	position: absolute;
+	top: 50%;
+	left: 0;
+	width: 15px;
+	border-top: 1px solid currentColor;
+	content: "";
+	transform: rotate(-60deg);
+}
+
+/* 下層ページ用の見出し */
+.page__title {
+	color: #fff;
+}
+
+
+/* 下層ページ用のMV */
+.page__mv {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	height: 240px;
+	background-color: #ccc;
+}
+
+
 /* ヘッダー */
 .header {
 	position: relative;
